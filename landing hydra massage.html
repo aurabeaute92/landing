@@ -1,68 +1,16 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="fr">
 <head>
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 24.8.1.2 (Linux)"/>
-	<meta name="created" content="00:00:00"/>
-	<meta name="changed" content="00:00:00"/>
-	<style type="text/css">
-		@page { size: 8.27in 11.69in; margin: 0.79in }
-		p { line-height: 115%; margin-bottom: 0.1in; background: transparent }
-		pre { background: transparent }
-		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		pre.cjk { font-family: "NSimSun", monospace; font-size: 10pt }
-		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
-	</style>
-</head>
-<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre class="western">&lt;!doctype html&gt;
-&lt;html lang=&quot;fr&quot;&gt;
-&lt;head&gt;
-  &lt;meta charset=&quot;utf-8&quot; /&gt;
-  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot; /&gt;
-  &lt;title&gt;Aura Beauté Institut — Offres découverte&lt;/title&gt;
-  &lt;meta name=&quot;description&quot; content=&quot;2 offres découverte Aura Beauté. Réservez votre créneau en ligne sur Planity.&quot; /&gt;
-  &lt;meta name=&quot;theme-color&quot; content=&quot;#efe6db&quot; /&gt;
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aura Beauté Institut — Offres découverte</title>
+  <meta name="description" content="2 offres découverte Aura Beauté. Réservez votre créneau en ligne sur Planity." />
+  <meta name="theme-color" content="#efe6db" />
 
-  &lt;!-- GA4 (chargé mais bloqué tant que l'utilisateur n'accepte pas) --&gt;
-  &lt;script&gt;
-    // 1) Mets ton ID GA4 ici :
-    const GA_MEASUREMENT_ID = &quot;G-XXXXXXXXXX&quot;;
-
-    // Consent state (localStorage)
-    const CONSENT_KEY = &quot;aura_consent_analytics&quot;;
-    const consent = localStorage.getItem(CONSENT_KEY); // &quot;granted&quot; | &quot;denied&quot; | null
-
-    // Setup gtag stub
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-
-    // Default: denied (RGPD-friendly)
-    gtag('consent', 'default', { analytics_storage: 'denied' });
-
-    // If user already accepted, grant consent immediately
-    if(consent === &quot;granted&quot;){
-      gtag('consent', 'update', { analytics_storage: 'granted' });
-    }
-  &lt;/script&gt;
-
-  &lt;script async src=&quot;https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX&quot;&gt;&lt;/script&gt;
-  &lt;script&gt;
-    // IMPORTANT: remplace aussi ici G-XXXXXXXXXX par le même ID
-    gtag('js', new Date());
-    gtag('config', &quot;G-XXXXXXXXXX&quot;, { anonymize_ip: true });
-  &lt;/script&gt;
-
-  &lt;style&gt;
+  <style>
     :root{
-      --bg:#fbf7f2;
-      --card:#ffffff;
-      --ink:#1f1f1f;
-      --muted:#6b6b6b;
-      --line:rgba(31,31,31,.10);
-      --accent:#9b7f6a;
-      --accent2:#0f0f0f;
-      --shadow: 0 16px 40px rgba(0,0,0,.10);
+      --bg:#fbf7f2; --ink:#1f1f1f; --muted:#6b6b6b; --line:rgba(31,31,31,.10);
+      --accent:#9b7f6a; --accent2:#0f0f0f; --shadow: 0 16px 40px rgba(0,0,0,.10);
       --radius: 18px;
     }
     *{box-sizing:border-box}
@@ -77,10 +25,7 @@
       line-height:1.45;
     }
     .container{max-width:1000px; margin:0 auto; padding:22px 18px 120px}
-    header{
-      display:flex; align-items:center; justify-content:space-between;
-      gap:12px; padding:10px 0 22px;
-    }
+    header{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0 22px;}
     .brand{display:flex; align-items:center; gap:10px; text-decoration:none;}
     .logo{
       width:40px; height:40px; border-radius:14px;
@@ -88,13 +33,7 @@
       box-shadow: 0 10px 25px rgba(155,127,106,.25);
       position:relative;
     }
-    .logo:after{
-      content:&quot;A&quot;;
-      position:absolute; inset:0;
-      display:grid; place-items:center;
-      color:#fff; font-weight:800;
-      letter-spacing:.5px;
-    }
+    .logo:after{content:"A"; position:absolute; inset:0; display:grid; place-items:center; color:#fff; font-weight:800;}
     .brand h1{font-size:14px; margin:0; letter-spacing:.3px}
     .brand span{display:block; font-size:12px; color:var(--muted); margin-top:2px}
 
@@ -102,16 +41,11 @@
     .btn{
       display:inline-flex; align-items:center; justify-content:center; gap:10px;
       padding:12px 16px; border-radius:999px; border:1px solid var(--line);
-      background:#fff; text-decoration:none; font-weight:700;
+      background:#fff; text-decoration:none; font-weight:700; white-space:nowrap; cursor:pointer;
       transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
-      white-space:nowrap;
-      cursor:pointer;
     }
     .btn:hover{transform:translateY(-1px); box-shadow: 0 12px 30px rgba(0,0,0,.12)}
-    .btn.primary{
-      background: var(--accent2);
-      color:#fff; border-color: transparent;
-    }
+    .btn.primary{background: var(--accent2); color:#fff; border-color: transparent;}
     .btn.primary:hover{background:#000}
 
     .hero{
@@ -127,18 +61,18 @@
       padding:8px 12px; border-radius:999px;
       background:rgba(155,127,106,.12);
       border:1px solid rgba(155,127,106,.22);
-      color:#3a2f28;
-      font-size:12px; font-weight:750;
+      color:#3a2f28; font-size:12px; font-weight:750;
     }
     .title{margin:10px 0 6px; font-size:34px; line-height:1.08; letter-spacing:-.6px}
     .subtitle{margin:0; color:var(--muted); font-size:14px}
 
-    .grid{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:14px;
-      margin-top:14px;
+    .info{margin-top:14px; display:flex; flex-wrap:wrap; gap:10px; color:var(--muted); font-size:12px;}
+    .chip{
+      padding:8px 10px; border-radius:999px; border:1px solid var(--line);
+      background:rgba(255,255,255,.7); text-decoration:none; color:inherit;
     }
+
+    .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px;}
     @media (max-width:860px){ .grid{grid-template-columns:1fr} }
 
     .offer{
@@ -151,31 +85,10 @@
       overflow:hidden;
     }
     .offer:before{
-      content:&quot;&quot;;
-      position:absolute; right:-120px; top:-140px;
+      content:""; position:absolute; right:-120px; top:-140px;
       width:320px; height:320px; border-radius:50%;
       background: radial-gradient(circle at 30% 30%, rgba(155,127,106,.30), transparent 60%);
       filter: blur(2px);
-    }
-    .offer h2{margin:0 0 8px; font-size:16px}
-    .offer p{margin:0 0 12px; color:var(--muted); font-size:13px}
-    .price{
-      display:flex; align-items:baseline; justify-content:space-between; gap:10px;
-      padding:14px;
-      border-radius:16px;
-      background:#fff;
-      border:1px solid var(--line);
-      margin:12px 0 12px;
-      position:relative;
-      z-index:1;
-    }
-    .price strong{font-size:24px}
-    .price small{color:var(--muted)}
-    .strike{
-      font-size:13px; color:var(--muted);
-      text-decoration: line-through;
-      margin-left:8px;
-      font-weight:650;
     }
     .tag{
       display:inline-flex; align-items:center;
@@ -183,317 +96,246 @@
       background: rgba(0,0,0,.06);
       border:1px solid var(--line);
       font-size:12px; font-weight:750;
-    }
-    .list{
-      margin:0; padding-left:18px;
-      color:var(--muted); font-size:13px;
       position:relative; z-index:1;
     }
-    .offer .cta{
-      display:flex; gap:10px; flex-wrap:wrap;
-      margin-top:14px;
-      position:relative; z-index:1;
+    .offer h2{margin:10px 0 8px; font-size:16px; position:relative; z-index:1;}
+    .offer p{margin:0 0 12px; color:var(--muted); font-size:13px; position:relative; z-index:1;}
+    .price{
+      display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+      padding:14px; border-radius:16px; background:#fff; border:1px solid var(--line);
+      margin:12px 0 12px; position:relative; z-index:1;
     }
-    .note{
-      margin-top:12px; font-size:12px; color:var(--muted);
-      position:relative; z-index:1;
-    }
-
-    .info{
-      margin-top:14px;
-      display:flex; flex-wrap:wrap; gap:10px;
-      color:var(--muted);
-      font-size:12px;
-    }
-    .chip{
-      padding:8px 10px; border-radius:999px;
-      border:1px solid var(--line);
-      background:rgba(255,255,255,.7);
-      text-decoration:none;
-      color:inherit;
-    }
-    .chip:hover{box-shadow: 0 10px 25px rgba(0,0,0,.08)}
+    .price strong{font-size:24px}
+    .price small{color:var(--muted)}
+    .strike{font-size:13px; color:var(--muted); text-decoration: line-through; margin-left:8px; font-weight:650;}
+    .list{margin:0; padding-left:18px; color:var(--muted); font-size:13px; position:relative; z-index:1;}
+    .cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; position:relative; z-index:1;}
+    .note{margin-top:12px; font-size:12px; color:var(--muted); position:relative; z-index:1;}
 
     /* Form */
     .field{
-      width:100%;
-      padding:12px 14px;
-      border-radius:14px;
-      border:1px solid rgba(31,31,31,.10);
-      background:#fff;
-      font: inherit;
+      width:100%; padding:12px 14px; border-radius:14px;
+      border:1px solid rgba(31,31,31,.10); background:#fff; font: inherit;
     }
-    .form-grid{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:10px;
-      margin-top:10px;
-    }
+    .form-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px;}
     @media (max-width:680px){ .form-grid{grid-template-columns:1fr} }
 
     /* Sticky mobile CTA */
     .sticky{
       position:fixed; left:0; right:0; bottom:0;
-      background: rgba(251,247,242,.85);
-      backdrop-filter: blur(10px);
-      border-top:1px solid var(--line);
-      padding:10px 14px;
-      display:none;
-      z-index:50;
+      background: rgba(251,247,242,.85); backdrop-filter: blur(10px);
+      border-top:1px solid var(--line); padding:10px 14px;
+      display:none; z-index:50;
     }
     .sticky .wrap{
       max-width:1000px; margin:0 auto;
       display:flex; gap:10px; align-items:center; justify-content:space-between;
     }
     .sticky .wrap span{font-size:12px; color:var(--muted)}
-    @media (max-width:900px){
-      .actions{display:none}
-      .sticky{display:block}
+    @media (max-width:900px){ .actions{display:none} .sticky{display:block} }
+
+    /* Optional local counter */
+    .mini-counter{
+      margin-top:12px;
+      font-size:12px;
+      color:var(--muted);
     }
+  </style>
+</head>
 
-    /* Cookie banner */
-    .cookie{
-      position:fixed;
-      left:14px; right:14px; bottom:76px;
-      max-width:1000px; margin:0 auto;
-      background: rgba(255,255,255,.92);
-      border:1px solid var(--line);
-      border-radius:18px;
-      box-shadow: 0 16px 40px rgba(0,0,0,.12);
-      padding:12px 12px;
-      display:none;
-      z-index:60;
-    }
-    .cookie .row{
-      display:flex; gap:12px; align-items:center; justify-content:space-between;
-      flex-wrap:wrap;
-    }
-    .cookie p{margin:0; font-size:12px; color:var(--muted)}
-    .cookie .btn{padding:10px 14px}
-  &lt;/style&gt;
-&lt;/head&gt;
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#top" aria-label="Aura Beauté Institut">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Aura Beauté — Institut</h1>
+          <span>Boulogne-Billancourt</span>
+        </div>
+      </a>
 
-&lt;body&gt;
-  &lt;div class=&quot;container&quot;&gt;
-    &lt;header&gt;
-      &lt;a class=&quot;brand&quot; href=&quot;#top&quot; aria-label=&quot;Aura Beauté Institut&quot;&gt;
-        &lt;div class=&quot;logo&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
-        &lt;div&gt;
-          &lt;h1&gt;Aura Beauté — Institut&lt;/h1&gt;
-          &lt;span&gt;Boulogne-Billancourt&lt;/span&gt;
-        &lt;/div&gt;
-      &lt;/a&gt;
+      <div class="actions">
+        <a class="btn" href="https://www.instagram.com/aurabeaute_institut/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn primary planityBtn" data-label="header"
+           href="https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&utm_medium=header&utm_campaign=offre_decouverte"
+           target="_blank" rel="noopener">Réserver sur Planity</a>
+      </div>
+    </header>
 
-      &lt;div class=&quot;actions&quot;&gt;
-        &lt;a class=&quot;btn&quot; href=&quot;https://www.instagram.com/aurabeaute_institut/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Instagram&lt;/a&gt;
-        &lt;a class=&quot;btn primary planityBtn&quot; data-label=&quot;header&quot;
-           href=&quot;https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&amp;utm_medium=header&amp;utm_campaign=offre_decouverte&quot;
-           target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Réserver sur Planity&lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/header&gt;
+    <section id="top" class="hero">
+      <span class="pill">Offres découverte • réservation en ligne</span>
+      <h2 class="title">Choisissez votre offre découverte</h2>
+      <p class="subtitle">2 formules premium à prix lancement. Réservation en 1 minute via Planity.</p>
 
-    &lt;section id=&quot;top&quot; class=&quot;hero&quot;&gt;
-      &lt;span class=&quot;pill&quot;&gt;Offres découverte • réservation en ligne&lt;/span&gt;
-      &lt;h2 class=&quot;title&quot;&gt;Choisissez votre offre découverte&lt;/h2&gt;
-      &lt;p class=&quot;subtitle&quot;&gt;2 formules premium à prix lancement. Réservation en 1 minute via Planity.&lt;/p&gt;
-
-      &lt;div class=&quot;info&quot;&gt;
-        &lt;span class=&quot;chip&quot;&gt;📍 40 rue de la Rochefoucauld, 92100 Boulogne-Billancourt&lt;/span&gt;
-        &lt;span class=&quot;chip&quot;&gt;📞 07 59 71 98 20&lt;/span&gt;
-        &lt;a class=&quot;chip&quot; href=&quot;https://www.instagram.com/aurabeaute_institut/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+      <div class="info">
+        <span class="chip">📍 40 rue de la Rochefoucauld, 92100 Boulogne-Billancourt</span>
+        <span class="chip">📞 07 59 71 98 20</span>
+        <a class="chip" href="https://www.instagram.com/aurabeaute_institut/" target="_blank" rel="noopener">
           📸 Instagram : https://www.instagram.com/aurabeaute_institut/
-        &lt;/a&gt;
-      &lt;/div&gt;
-    &lt;/section&gt;
+        </a>
+      </div>
 
-    &lt;section class=&quot;grid&quot;&gt;
-      &lt;!-- Offre 1 --&gt;
-      &lt;article class=&quot;offer&quot;&gt;
-        &lt;span class=&quot;tag&quot;&gt;Offre 1 • Visage&lt;/span&gt;
-        &lt;h2&gt;Hydrafacial + massage visage offert&lt;/h2&gt;
-        &lt;p&gt;Nettoyage en profondeur, éclat immédiat, peau plus lisse + massage visage inclus.&lt;/p&gt;
+      <!-- Compteur local (optionnel) -->
+      <div class="mini-counter" id="localCounter" style="display:none"></div>
+    </section>
 
-        &lt;div class=&quot;price&quot;&gt;
-          &lt;div&gt;
-            &lt;strong&gt;99€&lt;/strong&gt;
-            &lt;span class=&quot;strike&quot;&gt;150€&lt;/span&gt;&lt;br/&gt;
-            &lt;small&gt;Durée : 1h15&lt;/small&gt;
-          &lt;/div&gt;
-          &lt;span class=&quot;pill&quot;&gt;Économie : 51€&lt;/span&gt;
-        &lt;/div&gt;
+    <section class="grid">
+      <article class="offer">
+        <span class="tag">Offre 1 • Visage</span>
+        <h2>Hydrafacial + massage visage offert</h2>
+        <p>Nettoyage en profondeur, éclat immédiat, peau plus lisse + massage visage inclus.</p>
 
-        &lt;ul class=&quot;list&quot;&gt;
-          &lt;li&gt;Hydrafacial / soin du visage complet&lt;/li&gt;
-          &lt;li&gt;Massage visage offert&lt;/li&gt;
-          &lt;li&gt;Conseils routine adaptés&lt;/li&gt;
-        &lt;/ul&gt;
+        <div class="price">
+          <div>
+            <strong>99€</strong><span class="strike">150€</span><br/>
+            <small>Durée : 1h15</small>
+          </div>
+          <span class="pill">Économie : 51€</span>
+        </div>
 
-        &lt;div class=&quot;cta&quot;&gt;
-          &lt;a class=&quot;btn primary planityBtn&quot; data-label=&quot;offre1&quot;
-             href=&quot;https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&amp;utm_medium=offre1&amp;utm_campaign=offre_decouverte&quot;
-             target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Réserver sur Planity&lt;/a&gt;
-          &lt;a class=&quot;btn&quot; href=&quot;tel:+33759719820&quot;&gt;Appeler&lt;/a&gt;
-        &lt;/div&gt;
+        <ul class="list">
+          <li>Hydrafacial / soin du visage complet</li>
+          <li>Massage visage offert</li>
+          <li>Conseils routine adaptés</li>
+        </ul>
 
-        &lt;div class=&quot;note&quot;&gt;Places limitées selon disponibilités Planity.&lt;/div&gt;
-      &lt;/article&gt;
+        <div class="cta">
+          <a class="btn primary planityBtn" data-label="offre1"
+             href="https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&utm_medium=offre1&utm_campaign=offre_decouverte"
+             target="_blank" rel="noopener">Réserver sur Planity</a>
+          <a class="btn" href="tel:+33759719820">Appeler</a>
+        </div>
+        <div class="note">Places limitées selon disponibilités Planity.</div>
+      </article>
 
-      &lt;!-- Offre 2 --&gt;
-      &lt;article class=&quot;offer&quot;&gt;
-        &lt;span class=&quot;tag&quot;&gt;Offre 2 • Corps + Visage&lt;/span&gt;
-        &lt;h2&gt;Drainage lymphatique + Kobido (massage visage) offert&lt;/h2&gt;
-        &lt;p&gt;Détente, jambes plus légères, silhouette décongestionnée + Kobido inclus.&lt;/p&gt;
+      <article class="offer">
+        <span class="tag">Offre 2 • Corps + Visage</span>
+        <h2>Drainage lymphatique + Kobido (massage visage) offert</h2>
+        <p>Détente, jambes plus légères, silhouette décongestionnée + Kobido inclus.</p>
 
-        &lt;div class=&quot;price&quot;&gt;
-          &lt;div&gt;
-            &lt;strong&gt;130€&lt;/strong&gt;
-            &lt;span class=&quot;strike&quot;&gt;195€&lt;/span&gt;&lt;br/&gt;
-            &lt;small&gt;Durée : 1h30&lt;/small&gt;
-          &lt;/div&gt;
-          &lt;span class=&quot;pill&quot;&gt;Économie : 65€&lt;/span&gt;
-        &lt;/div&gt;
+        <div class="price">
+          <div>
+            <strong>130€</strong><span class="strike">195€</span><br/>
+            <small>Durée : 1h30</small>
+          </div>
+          <span class="pill">Économie : 65€</span>
+        </div>
 
-        &lt;ul class=&quot;list&quot;&gt;
-          &lt;li&gt;Drainage lymphatique&lt;/li&gt;
-          &lt;li&gt;Kobido (massage visage) offert&lt;/li&gt;
-          &lt;li&gt;Conseils pour optimiser les résultats&lt;/li&gt;
-        &lt;/ul&gt;
+        <ul class="list">
+          <li>Drainage lymphatique</li>
+          <li>Kobido (massage visage) offert</li>
+          <li>Conseils pour optimiser les résultats</li>
+        </ul>
 
-        &lt;div class=&quot;cta&quot;&gt;
-          &lt;a class=&quot;btn primary planityBtn&quot; data-label=&quot;offre2&quot;
-             href=&quot;https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&amp;utm_medium=offre2&amp;utm_campaign=offre_decouverte&quot;
-             target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Réserver sur Planity&lt;/a&gt;
-          &lt;a class=&quot;btn&quot; href=&quot;tel:+33759719820&quot;&gt;Appeler&lt;/a&gt;
-        &lt;/div&gt;
+        <div class="cta">
+          <a class="btn primary planityBtn" data-label="offre2"
+             href="https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&utm_medium=offre2&utm_campaign=offre_decouverte"
+             target="_blank" rel="noopener">Réserver sur Planity</a>
+          <a class="btn" href="tel:+33759719820">Appeler</a>
+        </div>
+        <div class="note">Idéal si objectif silhouette / rétention d’eau.</div>
+      </article>
+    </section>
 
-        &lt;div class=&quot;note&quot;&gt;Idéal si objectif silhouette / rétention d’eau.&lt;/div&gt;
-      &lt;/article&gt;
-    &lt;/section&gt;
+    <!-- Formulaire leads (D) - Formspree -->
+    <section class="hero" style="margin-top:14px">
+      <span class="pill">Recevoir les créneaux & infos</span>
+      <h2 style="margin:10px 0 6px; font-size:18px">Laissez vos coordonnées</h2>
+      <p class="subtitle">On vous recontacte rapidement au sujet de l’offre choisie (pas de spam).</p>
 
-    &lt;!-- D: Formulaire leads (Formspree) --&gt;
-    &lt;section class=&quot;hero&quot; style=&quot;margin-top:14px&quot;&gt;
-      &lt;span class=&quot;pill&quot;&gt;Recevoir les créneaux &amp; infos&lt;/span&gt;
-      &lt;h2 style=&quot;margin:10px 0 6px; font-size:18px&quot;&gt;Laissez vos coordonnées&lt;/h2&gt;
-      &lt;p class=&quot;subtitle&quot;&gt;On vous recontacte rapidement au sujet de l’offre choisie (pas de spam).&lt;/p&gt;
+      <form id="leadForm" action="https://formspree.io/f/xnjbyalr" method="POST" style="margin-top:12px">
+        <!-- Honeypot anti-spam -->
+        <input type="text" name="_gotcha" style="display:none">
 
-      &lt;!-- Remplace action= par ton endpoint Formspree --&gt;
-      &lt;form id=&quot;leadForm&quot; action=&quot;https://formspree.io/f/xnjbyalr&quot; method=&quot;POST&quot; style=&quot;margin-top:12px&quot;&gt;
-        &lt;div class=&quot;form-grid&quot;&gt;
-          &lt;input class=&quot;field&quot; name=&quot;prenom&quot; placeholder=&quot;Prénom&quot; required&gt;
-          &lt;input class=&quot;field&quot; name=&quot;telephone&quot; placeholder=&quot;Téléphone&quot; required&gt;
-        &lt;/div&gt;
+        <div class="form-grid">
+          <input class="field" name="prenom" placeholder="Prénom" required>
+          <input class="field" name="telephone" placeholder="Téléphone" required>
+        </div>
 
-        &lt;div class=&quot;form-grid&quot;&gt;
-          &lt;input class=&quot;field&quot; type=&quot;email&quot; name=&quot;email&quot; placeholder=&quot;Email (optionnel)&quot;&gt;
-          &lt;select class=&quot;field&quot; name=&quot;offre&quot; required&gt;
-            &lt;option value=&quot;&quot; disabled selected&gt;Offre souhaitée&lt;/option&gt;
-            &lt;option&gt;Hydrafacial + massage visage offert&lt;/option&gt;
-            &lt;option&gt;Drainage lymphatique + Kobido offert&lt;/option&gt;
-          &lt;/select&gt;
-        &lt;/div&gt;
+        <div class="form-grid">
+          <input class="field" type="email" name="email" placeholder="Email (optionnel)">
+          <select class="field" name="offre" required>
+            <option value="" disabled selected>Offre souhaitée</option>
+            <option>Hydrafacial + massage visage offert</option>
+            <option>Drainage lymphatique + Kobido offert</option>
+          </select>
+        </div>
 
-        &lt;label style=&quot;display:block; margin-top:10px; font-size:12px; color:#6b6b6b&quot;&gt;
-          &lt;input type=&quot;checkbox&quot; required&gt;
-          J’accepte d’être contacté(e) au sujet de ma demande.
-        &lt;/label&gt;
+        <label style="display:block; margin-top:10px; font-size:12px; color:#6b6b6b">
+          <input type="checkbox" required> J’accepte d’être contacté(e) au sujet de ma demande.
+        </label>
 
-        &lt;button class=&quot;btn primary&quot; type=&quot;submit&quot; style=&quot;margin-top:12px; width:100%&quot;&gt;
-          Envoyer
-        &lt;/button&gt;
+        <button class="btn primary" type="submit" style="margin-top:12px; width:100%">Envoyer</button>
+        <div id="formMsg" style="margin-top:10px; font-size:12px; color:var(--muted)"></div>
+      </form>
+    </section>
 
-        &lt;div id=&quot;formMsg&quot; style=&quot;margin-top:10px; font-size:12px; color:var(--muted)&quot;&gt;&lt;/div&gt;
-      &lt;/form&gt;
-    &lt;/section&gt;
+    <footer style="margin-top:16px; color:var(--muted); font-size:12px; padding:10px 2px 0;">
+      © <span id="year"></span> Aura Beauté Institut — Tous droits réservés.
+    </footer>
+  </div>
 
-    &lt;footer style=&quot;margin-top:16px; color:var(--muted); font-size:12px; padding:10px 2px 0;&quot;&gt;
-      © &lt;span id=&quot;year&quot;&gt;&lt;/span&gt; Aura Beauté Institut — Tous droits réservés.
-    &lt;/footer&gt;
-  &lt;/div&gt;
+  <div class="sticky">
+    <div class="wrap">
+      <span>Réservez votre offre découverte</span>
+      <a class="btn primary planityBtn" data-label="sticky"
+         href="https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&utm_medium=sticky&utm_campaign=offre_decouverte"
+         target="_blank" rel="noopener">Réserver</a>
+    </div>
+  </div>
 
-  &lt;div class=&quot;sticky&quot;&gt;
-    &lt;div class=&quot;wrap&quot;&gt;
-      &lt;span&gt;Réservez votre offre découverte&lt;/span&gt;
-      &lt;a class=&quot;btn primary planityBtn&quot; data-label=&quot;sticky&quot;
-         href=&quot;https://www.planity.com/aura-beaute-92100-boulogne-billancourt?utm_source=landing&amp;utm_medium=sticky&amp;utm_campaign=offre_decouverte&quot;
-         target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Réserver&lt;/a&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-
-  &lt;!-- Cookie banner --&gt;
-  &lt;div class=&quot;cookie&quot; id=&quot;cookieBanner&quot; role=&quot;dialog&quot; aria-label=&quot;Cookies&quot;&gt;
-    &lt;div class=&quot;row&quot;&gt;
-      &lt;p&gt;On utilise des cookies de mesure d’audience pour améliorer la page. Accepter ?&lt;/p&gt;
-      &lt;div style=&quot;display:flex; gap:10px; flex-wrap:wrap&quot;&gt;
-        &lt;button class=&quot;btn&quot; id=&quot;cookieDeny&quot; type=&quot;button&quot;&gt;Refuser&lt;/button&gt;
-        &lt;button class=&quot;btn primary&quot; id=&quot;cookieAccept&quot; type=&quot;button&quot;&gt;Accepter&lt;/button&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-
-  &lt;script&gt;
+  <script>
     // Year
-    document.getElementById(&quot;year&quot;).textContent = new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Show cookie banner if no choice yet
-    const CONSENT_KEY = &quot;aura_consent_analytics&quot;;
-    const banner = document.getElementById(&quot;cookieBanner&quot;);
-    const consent = localStorage.getItem(CONSENT_KEY);
-    if(!consent){ banner.style.display = &quot;block&quot;; }
+    // (Optionnel) compteur local de clics Planity (ne compte que sur TON navigateur)
+    const COUNTER_KEY = "aura_planity_clicks_local";
+    const counterEl = document.getElementById("localCounter");
+    const showLocalCounter = false; // mets true si tu veux l'afficher sur TON écran
 
-    function setConsent(value){
-      localStorage.setItem(CONSENT_KEY, value); // &quot;granted&quot; | &quot;denied&quot;
-      try{
-        gtag('consent', 'update', { analytics_storage: value === &quot;granted&quot; ? &quot;granted&quot; : &quot;denied&quot; });
-      } catch(e){}
-      banner.style.display = &quot;none&quot;;
+    function updateCounter(){
+      const n = Number(localStorage.getItem(COUNTER_KEY) || "0");
+      if(showLocalCounter){
+        counterEl.style.display = "block";
+        counterEl.textContent = "Compteur local (ton navigateur) — clics Planity : " + n;
+      }
     }
-    document.getElementById(&quot;cookieAccept&quot;).addEventListener(&quot;click&quot;, () =&gt; setConsent(&quot;granted&quot;));
-    document.getElementById(&quot;cookieDeny&quot;).addEventListener(&quot;click&quot;, () =&gt; setConsent(&quot;denied&quot;));
+    updateCounter();
 
-    // Track Planity clicks (B)
-    function trackPlanity(label){
-      try{
-        gtag('event', 'clic_reserver_planity', {
-          event_category: 'conversion',
-          event_label: label
-        });
-      } catch(e){}
-    }
-    document.querySelectorAll('.planityBtn').forEach(btn =&gt; {
-      btn.addEventListener('click', () =&gt; trackPlanity(btn.dataset.label || 'unknown'));
+    document.querySelectorAll(".planityBtn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const n = Number(localStorage.getItem(COUNTER_KEY) || "0") + 1;
+        localStorage.setItem(COUNTER_KEY, String(n));
+        updateCounter();
+      });
     });
 
-    // Lead form submit (D) - AJAX to avoid leaving page
-    const leadForm = document.getElementById(&quot;leadForm&quot;);
-    const formMsg = document.getElementById(&quot;formMsg&quot;);
+    // Formspree submit (AJAX pour rester sur la page)
+    const leadForm = document.getElementById("leadForm");
+    const formMsg = document.getElementById("formMsg");
 
-    leadForm.addEventListener(&quot;submit&quot;, async (e) =&gt; {
+    leadForm.addEventListener("submit", async (e) => {
       e.preventDefault();
-      formMsg.textContent = &quot;Envoi en cours…&quot;;
+      formMsg.textContent = "Envoi en cours…";
 
       try{
         const data = new FormData(leadForm);
         const res = await fetch(leadForm.action, {
-          method: &quot;POST&quot;,
+          method: "POST",
           body: data,
-          headers: { &quot;Accept&quot;: &quot;application/json&quot; }
+          headers: { "Accept": "application/json" }
         });
 
         if(res.ok){
-          formMsg.textContent = &quot;Merci ! Votre demande a bien été envoyée ✅&quot;;
+          formMsg.textContent = "Merci ! Votre demande a bien été envoyée ✅";
           leadForm.reset();
-          try{
-            gtag('event', 'lead_submit', { event_category:'lead', event_label:'aura-leads' });
-          } catch(e){}
         } else {
-          formMsg.textContent = &quot;Oups… Impossible d’envoyer. Réessayez ou appelez-nous.&quot;;
+          formMsg.textContent = "Oups… Impossible d’envoyer. Réessayez ou appelez-nous.";
         }
       } catch(err){
-        formMsg.textContent = &quot;Oups… Problème réseau. Réessayez ou appelez-nous.&quot;;
+        formMsg.textContent = "Oups… Problème réseau. Réessayez ou appelez-nous.";
       }
     });
-  &lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;</pre>
+  </script>
 </body>
 </html>
